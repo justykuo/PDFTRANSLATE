@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 測試與執行暫存輸出
+tests/out/
+*.ocr.json
+*.review.xlsx
+*_繁中.pdf
+
+# 環境變數與金鑰
+.env
+*.key
+
+# 系統與編輯器檔案
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
